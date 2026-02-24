@@ -9,7 +9,8 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "aaplmsft",
-            path: "Sources/aaplmsft"
+            path: "Sources/aaplmsft",
+            resources: [.process("Assets.xcassets")]
         )
     ]
 )
